@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Customer Service Feedback</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="media.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <div class="noise-overlay"></div>
+    <nav
+      class="fixed w-full z-50 nav-glass transition-all duration-500"
+      id="navbar"
+    >
+      <div class="max-w-7xl mx-auto px-6 py-4">
+        <div class="flex items-center justify-between">
+          <a
+            href="#"
+            class="font-display font-bold text-2xl tracking-tight magnetic-link"
+          >
+            YumCart
+          </a>
+
+      <div class="nav-menu">
+        <ul class="nav-links">
+
+          <li><a href="../index.html" target="_self">Home</a></li>
+          <li><a href="./index.html" target="_self">About FC</a></li>
+          <li>
+            <a href="../restuarant/index.html" target="_self">Restaurants</a>
+          </li>
+          <li><a href="../career/index.html" target="_self">Careers</a></li>
+          <li><a href="../blog/index.html" target="_self">Blog</a></li>
+          <li><a href="../feedback/index.html" target="_self">Feedback</a></li>
+          <li><a href="../faq/index.html" target="_self">FAQs</a></li>
+        </ul>
+      </div>
+
+              <div class="nav-background2"></div>
+
+          <div class="hidden md:flex items-center gap-4" id="hide">
+            <button
+              class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white hover:text-black transition-all magnetic-link"
+            >
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+                />
+              </svg>
+            </button>
+            <button
+              class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white hover:text-black transition-all magnetic-link"
+            >
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"
+                />
+              </svg>
+            </button>
+          </div>
+
+      <div class="menu-btn" id="menuBtn">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+      </div>
+        </div>
+      </div>
+
+
+    </nav>
+    <div class="container">
+      <div class="header">
+        <h1>Customer Service Feedback</h1>
+        <p>
+          Hi there, we'd love to hear from you! Your feedback helps us grow and
+          serve you better. This will only take 2 minutes.
+        </p>
+      </div>
+
+      <div class="success-message" id="successMessage">
+        Thank you! Your feedback has been submitted successfully.
+      </div>
+
+      <form
+        action="https://formspree.io/f/mgopkrdv"
+        method="POST"
+        class="feedback-form"
+        id="feedbackForm"
+      >
+        <div class="form-group">
+          <label class="form-label" for="phone"
+            >YumCart Registered Phone Number</label
+          >
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            class="form-input"
+            placeholder="Enter phone number"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="email"
+            >Email Address (so we can reply to you)</label
+          >
+          <input
+            type="email"
+            id="email"
+            name="email"
+            class="form-input"
+            placeholder="Enter your email address"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="improvement">
+            What's one thing you wish the YC app could do better or differently
+            right now?
+          </label>
+          <textarea
+            id="improvement"
+            name="improvement"
+            class="form-textarea"
+            placeholder="Write response"
+            required
+          ></textarea>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="features">
+            Are there any features or tools you've seen on other apps (Food or
+            E-commerce) that you'd love to see on the YC app?
+          </label>
+          <textarea
+            id="features"
+            name="features"
+            class="form-textarea"
+            placeholder="Write response"
+            required
+          ></textarea>
+        </div>
+
+        <div class="submit-container">
+          <button type="submit" class="submit-btn" id="submitBtn">
+            Submit Feedback
+          </button>
+        </div>
+      </form>
+    </div>
+
+    <script>
+      const form = document.getElementById("feedbackForm");
+      const submitBtn = document.getElementById("submitBtn");
+      const successMessage = document.getElementById("successMessage");
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        submitBtn.textContent = "Submitting...";
+        submitBtn.style.opacity = "0.7";
+
+        const formData = new FormData(form);
+
+        fetch(form.action, {
+          method: "POST",
+          body: formData,
+          headers: {
+            Accept: "application/json",
+          },
+        })
+          .then((response) => {
+            submitBtn.textContent = "Submit Feedback";
+            submitBtn.style.opacity = "1";
+
+            if (response.ok) {
+              successMessage.classList.add("show");
+              form.reset();
+
+              setTimeout(() => {
+                successMessage.classList.remove("show");
+              }, 5000);
+            } else {
+              throw new Error("Submission failed");
+            }
+          })
+          .catch((error) => {
+            submitBtn.textContent = "Submit Feedback";
+            submitBtn.style.opacity = "1";
+            alert("Something went wrong. Please try again.");
+          });
+      });
+    </script>
+  </body>
+</html>

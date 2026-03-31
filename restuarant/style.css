@@ -1,0 +1,269 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #0a0a0a;
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.noise-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 9998;
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}
+
+.nav-glass {
+  background: rgba(10, 10, 10, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+.banner-text {
+  padding-top: 151px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  flex-direction: column;
+}
+
+.banner-text h3 {
+  color: #808080;
+  font-weight: 600;
+}
+
+.cont {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.sliding-imagesCont {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  width: 100%;
+  place-items: center;
+  grid-row-gap: 13px;
+}
+
+.sliding-images {
+  width: 89%;
+  border-radius: 12px;
+  box-shadow: 0px 2px 9px #3333335e;
+  margin-top: 28px;
+  transition: 0.8s;
+  transition: 0.5s;
+}
+
+.sliding-images:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 20px 50px rgba(88, 88, 88, 0.15);
+  transition: 0.5s;
+}
+
+.sub-cont {
+  position: absolute;
+  z-index: 2;
+}
+
+.sub-img {
+  width: 80%;
+  position: relative;
+  left: 327px;
+  bottom: 34px;
+}
+
+.sliding-text {
+  padding: 15px;
+  text-transform: capitalize;
+}
+
+.img {
+  width: 100%;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  height: 210px;
+}
+
+.background {
+  background-image: url(./images/iphone.webp);
+  width: 39%;
+  height: 243px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: top;
+  position: relative;
+  top: 40px;
+}
+
+.hero {
+  display: flex;
+  justify-content: center;
+  padding: 80px 20px;
+}
+
+.hero-card {
+  max-width: 754px;
+  width: 100%;
+  border-radius: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* background: linear-gradient(90deg, #6ec9f5, #ff6b6b); */
+  height: 324px;
+  padding: 22px;
+}
+
+.hero-text h1 {
+  font-size: 42px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.2;
+  margin-bottom: 25px;
+}
+
+.app-icon {
+  width: 100%;
+  position: relative;
+  top: 18px;
+}
+
+.app-icon1 {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 31px;
+  width: 100%;
+}
+.app-iconCont {
+  background: #333;
+  color: #fff;
+  text-align: left;
+  align-items: center;
+  font-size: 16px;
+  padding: 5px;
+  border-radius: 9px;
+  box-shadow: 0px 3px 3px #19191957;
+  width: 49%;
+  padding: 8px;
+  transition: 0.8s;
+}
+
+.link {
+  display: flex;
+}
+
+.hero-text {
+  width: 53%;
+}
+
+.banner-text h1 {
+  font-size: 3rem;
+}
+
+.menu-line {
+  transition: all 0.3s ease;
+}
+
+.bar {
+    position: absolute;
+    width: 100%;
+    height: 3px;
+    background: hsl(0, 0%, 100%);
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: hsl(0, 0%, 100%);
+  font-size: 15px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.bar:nth-child(1) {
+  top: 0;
+}
+
+.bar:nth-child(2) {
+  top: 12px;
+}
+
+.bar:nth-child(3) {
+  bottom: 0;
+}
+
+.menu-btn {
+    width: 34px;
+    height: 28px;
+    position: relative;
+    cursor: pointer;
+    display: none;
+}
+
+.menu-btn.active .bar:nth-child(1) {
+  transform: rotate(45deg);
+  top: 12px;
+  background-color: white;
+  transition: 0.5s;
+}
+
+.menu-btn.active .bar:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-btn.active .bar:nth-child(3) {
+  transform: rotate(-45deg);
+  bottom: 13px;
+  background-color: white;
+  transition: 0.5s;
+}
+
+.nav-background2 {
+  display: none;
+  position: absolute;
+  top: -7px;
+  left: 0;
+  width: 100%;
+  height: 87px;
+  background: black;
+  z-index: -1;
+}

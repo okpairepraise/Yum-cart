@@ -1,0 +1,154 @@
+@media (max-width: 1200px) {
+  .restaurant-card {
+    flex: 0 0 calc(25% - 18px);
+  }
+}
+
+@media (max-width: 992px) {
+  .restaurant-card {
+    flex: 0 0 calc(33.333% - 16px);
+  }
+}
+
+@media (max-width: 900px) {
+  nav {
+    padding: 15px 20px;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .nav-links a {
+    color: hsl(0, 0%, 97%);
+    font-size: 32px;
+    padding: 53px;
+  }
+
+  .nav-links {
+    display: grid;
+    padding: 33px;
+    height: 90%;
+  }
+
+  .prod-card {
+    min-width: 33%;
+    width: 22%;
+    margin: 10px;
+    transition: 0.6s;
+  }
+
+  .nav-menu {
+    background: black;
+    position: absolute;
+    height: 100vh;
+    left: 0;
+    width: 100%;
+    top: 79px;
+    z-index: 4;
+    transform: translateX(-1000px);
+    transition: 0.5s;
+  }
+
+  .nav-background.active {
+    display: none;
+    transition: 0.5s;
+  }
+
+  .nav-background2 {
+    display: block;
+    transform: translateX(-1000px);
+    transition: 0.5s;
+  }
+
+  .nav-menu.active,
+  .nav-background2.active {
+    transform: translateX(0px);
+    transition: 0.5s ease-in;
+  }
+
+  .nav-icons {
+    display: none;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .app-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .image-section {
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-text h1 {
+    font-size: 36px;
+  }
+
+  .restaurant-card {
+    flex: 0 0 calc(50% - 12px);
+    min-width: 200px;
+  }
+
+  .slider-arrow {
+    width: 40px;
+    height: 40px;
+  }
+
+  .arrow-prev {
+    left: 10px;
+  }
+
+  .arrow-next {
+    right: 10px;
+  }
+
+  .hero-title {
+    font-size: 1.75rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .locations-grid,
+  .restaurants-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-links a {
+    color: hsl(0, 0%, 97%);
+    font-size: 27px;
+    padding: 13px;
+  }
+
+  .restaurant-card {
+    flex: 0 0 85%;
+  }
+
+  .product-cards {
+    display: grid;
+  }
+
+  .chef-card {
+    display: grid;
+  }
+
+  .image-container img {
+    height: 344px;
+    object-fit: cover;
+  }
+
+  .product-dots {
+    display: none;
+  }
+
+  .prod-card {
+    min-width: 96%;
+  }
+}

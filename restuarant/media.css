@@ -1,0 +1,105 @@
+@media (max-width: 900px) {
+  .hidden {
+    display: block;
+  }
+
+  #hide {
+    display: none;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .nav-links a {
+    color: hsl(0, 0%, 97%);
+    font-size: 32px;
+    padding: 53px;
+  }
+
+  .nav-links {
+    display: grid;
+    padding: 33px;
+    height: 90%;
+  }
+
+  .nav-menu {
+    background: black;
+    position: absolute;
+    height: 100vh;
+    left: 0;
+    width: 100%;
+    top: 64px;
+    z-index: 4;
+    transform: translateX(-1000px);
+    transition: 0.5s;
+  }
+
+  body.active {
+    overflow-y: clip;
+  }
+
+  .nav-background2 {
+    display: block;
+    transform: translateX(-1000px);
+    transition: 0.5s;
+  }
+
+  .nav-menu.active,
+  .nav-background2.active {
+    transform: translateX(0px);
+    transition: 0.5s ease-in;
+  }
+
+  .img {
+    object-fit: cover;
+  }
+
+  .sub-img {
+    left: 173px;
+  }
+}
+
+@media (max-width: 768px) {
+  .sub-img {
+    left: 168px;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-links a {
+    color: hsl(0, 0%, 97%);
+    font-size: 27px;
+    padding: 13px;
+  }
+
+  .sliding-imagesCont {
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 100%;
+    place-items: center;
+    grid-row-gap: 13px;
+  }
+
+  .sub-img {
+  display: none;
+  }
+
+  .background {
+    display: none;
+  }
+
+  .hero-text {
+    width: 100%;
+  }
+
+  .app-icon1 {
+    display: grid;
+    justify-content: center;
+    grid-row-gap: 6px;
+  }
+
+  .app-iconCont {
+    width: 100%;
+  }
+}
