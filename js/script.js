@@ -375,10 +375,22 @@ const navBackground = document.querySelector(".nav-background");
 const body = document.querySelector("body");
 const navBackground2 = document.querySelector(".nav-background2");
 
-menuBtn.addEventListener("click", () => {
+
+function toogle(){
   menuBtn.classList.toggle("active");
   navLinks.classList.toggle("active");
   navBackground.classList.toggle("active");
   navBackground2.classList.toggle("active");
   body.classList.toggle("active");
+}
+
+menuBtn.addEventListener("click", () => {
+  toogle()
 });
+
+const product=document.getElementById("products")
+
+product.addEventListener("click", () => {
+  toogle();
+  product.style.color="grey"
+})

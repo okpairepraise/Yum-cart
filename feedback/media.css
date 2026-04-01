@@ -20,7 +20,7 @@
   .nav-links {
     display: grid;
     padding: 33px;
-    height: 90%;
+    height: auto ;
   }
 
   .nav-menu {
@@ -48,15 +48,15 @@
   .nav-menu.active,
   .nav-background2.active {
     transform: translateX(0px);
-    transition: 0.5s ease-in;
+    transition: 0.5s ;
   }
 }
 
 @media (max-width: 480px) {
-  .nav-links a {
-    color: hsl(0, 0%, 97%);
-    font-size: 27px;
-    padding: 13px;
+ .nav-links a {
+  color: rgb(150, 150, 150);
+    font-size: 25px;
+    padding: 11px;
   }
 
   .header {

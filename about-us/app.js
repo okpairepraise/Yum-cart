@@ -1,6 +1,5 @@
 gsap.registerPlugin(ScrollTrigger);
 
-
 const menuBtn = document.getElementById("menuBtn");
 
 const reveals = document.querySelectorAll(".reveal");
@@ -108,5 +107,4 @@ menuBtn.addEventListener("click", () => {
   navBackground2.classList.toggle("active");
 
   console.log(true);
-  
 });

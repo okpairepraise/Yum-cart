@@ -20,7 +20,7 @@
   .nav-links {
     display: grid;
     padding: 33px;
-    height: 90%;
+    height: auto;
   }
 
   .nav-menu {
@@ -48,7 +48,7 @@
   .nav-menu.active,
   .nav-background2.active {
     transform: translateX(0px);
-    transition: 0.5s ease-in;
+    transition: 0.5s;
   }
 
   .img {
@@ -58,6 +58,9 @@
   .sub-img {
     left: 173px;
   }
+  .sliding-imagesCont {
+    grid-template-columns: auto auto;
+  }
 }
 
 @media (max-width: 768px) {
@@ -66,11 +69,11 @@
   }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 500px) {
   .nav-links a {
-    color: hsl(0, 0%, 97%);
-    font-size: 27px;
-    padding: 13px;
+    color: rgb(150, 150, 150);
+    font-size: 25px;
+    padding: 11px;
   }
 
   .sliding-imagesCont {
@@ -82,7 +85,7 @@
   }
 
   .sub-img {
-  display: none;
+    display: none;
   }
 
   .background {
